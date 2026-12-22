@@ -1,5 +1,7 @@
 # Intune ODC Log Collector
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 **GUI tool to collect Intune One Data Collector (ODC) logs for Microsoft Support.**
 
 ## What It Does
